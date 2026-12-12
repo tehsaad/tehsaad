@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210"><title>CodeBaseGPT</title>
+<rect x="1" y="1" width="478" height="208" rx="12" fill="#F6F8FA" stroke="#D0D7DE"></rect>
+<text x="28" y="42" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" letter-spacing="2" fill="#59636E"><tspan fill="#D9531E">03</tspan>  /  AI · DEVELOPER TOOLS</text>
+<text x="452" y="43" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="16" fill="#59636E">↗</text>
+<text x="28" y="90" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="27" font-weight="700" letter-spacing="-0.5" fill="#1F2328">CodeBaseGPT</text>
+<text x="28" y="122" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#59636E">Explore a codebase; answers cite</text>
+<text x="28" y="143" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" fill="#59636E">the exact file and line.</text>
+<rect x="28.5" y="166.5" width="72.4" height="24" rx="12" fill="none" stroke="#D0D7DE"></rect><text x="64.7" y="183" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#1F2328">Next.js</text>
+<rect x="108.9" y="166.5" width="79.6" height="24" rx="12" fill="none" stroke="#D0D7DE"></rect><text x="148.7" y="183" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#1F2328">pgvector</text>
+<rect x="196.5" y="166.5" width="101.2" height="24" rx="12" fill="none" stroke="#D0D7DE"></rect><text x="247.1" y="183" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#1F2328">Tree-sitter</text></svg>
