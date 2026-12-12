@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://www.tehsaad.site"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-tehsaad.site-FF7A45?style=flat-square&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/saad-rizwan-336b8b3ba/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Saad%20Rizwan-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/tehsaad/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Saad%20Rizwan-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
   <a href="mailto:tehsaad13453310@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-tehsaad13453310%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
   <a href="https://github.com/tehsaad"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-tehsaad-181717?style=flat-square&logo=github&logoColor=white"></a>
 </p>
